@@ -205,7 +205,7 @@ If I put all of this into one picture, it looks less like "a model" and more lik
 
 A request like question 6 might use the general model to understand the question, a small specialist model to pull out the product, firmware and error code, retrieval to find the right documentation and the customer's history, a procedure to decide what's allowed under warranty, and a tool to open the repair record. Each layer does the part it's best at.
 
-Which raises the question the next article is about: for any given step, **which part of the system should own the problem?** That's Part 2.
+Which raises the question the next article is about: for any given step, **which part of the system should own the problem?** That's [Part 2]({% post_url 2026-12-14-the-orchestrator %}).
 
 ## So, should you build another model?
 
@@ -240,7 +240,7 @@ What I am saying is that as models get better and easier to swap, more of the di
 
 ## Next
 
-In Part 2, I'll look at how a system decides what should handle each piece of work: the general model, a smaller specialist, retrieval, or a fixed procedure. I'll also look at what goes wrong when it decides badly.
+In [Part 2]({% post_url 2026-12-14-the-orchestrator %}), I look at how an orchestrator decides what to fetch, what applies and what happens next, and what goes wrong when the information it needs exists but never reaches the decision.
 
 *If you've been through the build-vs-buy question in your own organization, I'd like to hear where you landed and why. You can find me on [LinkedIn](https://www.linkedin.com/in/abinaya-govindan-59088311a/).*
 

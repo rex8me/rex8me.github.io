@@ -8,21 +8,26 @@ parts:
     slug: before-you-build-another-model
   - label: "Part 2"
     need: "Figure out what should do what, and let the system decide."
-    title: "The Orchestrator"
-    blurb: "Some steps are generic, some are deeply domain-specific, and some must follow a fixed procedure. Something has to tell them apart."
+    title: "The Orchestrator: How Agents Know What Applies"
+    blurb: "An answer can be relevant and still be wrong. What connected context adds, and how an orchestrator decides what to fetch, what applies and what happens next."
     slug: the-orchestrator
   - label: "Part 3"
     need: "Make sure the information it reasons over can be trusted."
     title: "Getting It Right"
-    blurb: "Retrieval that finds the right document for this product, this version and this user, not just a similar-looking one."
+    blurb: "Finding the source that actually fixes this issue, on this model, for this user: entities, relationships, versions, and the difference between mentioning a problem and solving it."
     slug: getting-it-right
   - label: "Part 4"
     need: "For the parts that need consistency, turn knowledge into reliable execution."
     title: "From Knowing to Doing"
-    blurb: "Where expert know-how should become repeatable, deterministic behavior, and where the model should still be free to reason."
+    blurb: "When the field and the manual disagree, which one becomes the procedure, and who approves it."
     slug: from-knowing-to-doing
   - label: "Part 5"
-    need: "Keep testing it, because the things underneath it will change."
+    need: "Keep testing it, especially when many teams are changing it."
     title: "Proving It and Keeping It Proven"
-    blurb: "Evaluation that still means something after the models, prompts and procedures underneath it have changed."
+    blurb: "Testing against what should have happened, and keeping it true when many teams change the system: shared evaluation, contracts between teams, and a release gate nobody skips."
     slug: proving-it
+  - label: "Part 6"
+    need: "Let it learn from real use, without letting it drift."
+    title: "Living With Change"
+    blurb: "A system that learns from expert decisions, earns autonomy one kind of task at a time, and can be undone."
+    slug: living-with-change
